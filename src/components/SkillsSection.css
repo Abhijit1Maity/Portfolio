@@ -1,0 +1,30 @@
+.skills-section {
+  padding: 4rem 2rem;
+  background: #f1f5f9;
+  color: #1e293b;
+  text-align: center;
+}
+.skills-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+}
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+}
+.skills-list li {
+  background: #38bdf8;
+  color: #fff;
+  padding: 0.75em 2em;
+  border-radius: 2em;
+  font-weight: bold;
+  font-size: 1.1rem;
+  transition: background 0.2s;
+}
+.skills-list li:hover {
+  background: #0ea5e9;
+}

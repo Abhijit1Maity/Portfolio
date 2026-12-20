@@ -1,0 +1,32 @@
+.projects-section {
+  padding: 4rem 2rem;
+  background: #fff;
+  color: #1e293b;
+  text-align: center;
+}
+.projects-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+}
+.projects-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+.project-card {
+  background: #f1f5f9;
+  border-radius: 1rem;
+  box-shadow: 0 2px 8px rgba(30,41,59,0.08);
+  padding: 2rem;
+  width: 300px;
+  text-align: left;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.project-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 8px 24px rgba(30,41,59,0.12);
+}
+.project-card h3 {
+  margin-bottom: 0.5rem;
+}
